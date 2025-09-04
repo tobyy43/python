@@ -1,0 +1,6 @@
+{
+    "name": "John Doe",
+    "age": 30,
+    "course": "Computer Science",
+    "skills": ["JavaScript", "Python", "C++", "Java", "HTML", "CSS", "SQL"]
+}
